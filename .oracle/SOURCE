@@ -1,0 +1,4 @@
+upstream: https://github.com/lumehq/lume
+commit: 3b02b3f554b5a7b1947f962b3d45804ddd214172
+license: GPL-3.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
